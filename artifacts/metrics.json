@@ -1,0 +1,178 @@
+{
+  "champion_model": "Random Forest (Balanced)",
+  "is_synthetic_dataset": true,
+  "dataset_size": 60000,
+  "test_size": 12000,
+  "fraud_count_test": 21,
+  "benchmarks": {
+    "Logistic Regression (Baseline)": {
+      "default_evaluation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "threshold_used": 0.5,
+        "confusion_matrix": {
+          "true_negatives": 11979,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_positives": 21
+        }
+      },
+      "cost_sensitive_summary": {
+        "optimal_threshold": 0.04,
+        "optimal_cost": 0.0,
+        "default_cost_at_0_5": 0.0,
+        "zero_system_cost": 5250.0,
+        "savings_vs_default_threshold": 0.0,
+        "savings_vs_zero_detection": 5250.0,
+        "cost_fn": 250.0,
+        "cost_fp": 5.0
+      },
+      "optimal_evaluation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "threshold_used": 0.04,
+        "confusion_matrix": {
+          "true_negatives": 11979,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_positives": 21
+        }
+      }
+    },
+    "Random Forest (Balanced)": {
+      "default_evaluation": {
+        "accuracy": 0.9995,
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333334,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0000000000000004,
+        "threshold_used": 0.5,
+        "confusion_matrix": {
+          "true_negatives": 11979,
+          "false_positives": 0,
+          "false_negatives": 6,
+          "true_positives": 15
+        }
+      },
+      "cost_sensitive_summary": {
+        "optimal_threshold": 0.09,
+        "optimal_cost": 0.0,
+        "default_cost_at_0_5": 1500.0,
+        "zero_system_cost": 5250.0,
+        "savings_vs_default_threshold": 1500.0,
+        "savings_vs_zero_detection": 5250.0,
+        "cost_fn": 250.0,
+        "cost_fp": 5.0
+      },
+      "optimal_evaluation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0000000000000004,
+        "threshold_used": 0.09,
+        "confusion_matrix": {
+          "true_negatives": 11979,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_positives": 21
+        }
+      }
+    },
+    "HistGradientBoosting": {
+      "default_evaluation": {
+        "accuracy": 0.9990833333333333,
+        "precision": 0.7777777777777778,
+        "recall": 0.6666666666666666,
+        "f1": 0.717948717948718,
+        "roc_auc": 0.9037283500093417,
+        "pr_auc": 0.7079850589770642,
+        "threshold_used": 0.5,
+        "confusion_matrix": {
+          "true_negatives": 11975,
+          "false_positives": 4,
+          "false_negatives": 7,
+          "true_positives": 14
+        }
+      },
+      "cost_sensitive_summary": {
+        "optimal_threshold": 0.19,
+        "optimal_cost": 1610.0,
+        "default_cost_at_0_5": 1770.0,
+        "zero_system_cost": 5250.0,
+        "savings_vs_default_threshold": 160.0,
+        "savings_vs_zero_detection": 3640.0,
+        "cost_fn": 250.0,
+        "cost_fp": 5.0
+      },
+      "optimal_evaluation": {
+        "accuracy": 0.9976666666666667,
+        "precision": 0.40540540540540543,
+        "recall": 0.7142857142857143,
+        "f1": 0.5172413793103449,
+        "roc_auc": 0.9037283500093417,
+        "pr_auc": 0.7079850589770642,
+        "threshold_used": 0.19,
+        "confusion_matrix": {
+          "true_negatives": 11957,
+          "false_positives": 22,
+          "false_negatives": 6,
+          "true_positives": 15
+        }
+      }
+    }
+  },
+  "feature_importances": {
+    "V14": 0.19445,
+    "V17": 0.15016,
+    "V10": 0.14206,
+    "V16": 0.12163,
+    "V12": 0.1082,
+    "V4": 0.09842,
+    "V3": 0.06362,
+    "V11": 0.04305,
+    "V2": 0.03466,
+    "V7": 0.01019,
+    "V1": 0.00896,
+    "V5": 0.00561,
+    "V28": 0.00293,
+    "V24": 0.00237,
+    "V13": 0.00223,
+    "V26": 0.00139,
+    "V15": 0.00126,
+    "scaled_amount": 0.00114,
+    "V23": 0.00104,
+    "V18": 0.00089,
+    "scaled_time": 0.00077,
+    "V6": 0.00075,
+    "V19": 0.00075,
+    "V22": 0.00073,
+    "V9": 0.00069,
+    "V20": 0.00052,
+    "V21": 0.00043,
+    "V8": 0.00038,
+    "V25": 0.00037,
+    "V27": 0.00034
+  },
+  "optimal_threshold": 0.09,
+  "cost_savings": {
+    "optimal_threshold": 0.09,
+    "optimal_cost": 0.0,
+    "default_cost_at_0_5": 1500.0,
+    "zero_system_cost": 5250.0,
+    "savings_vs_default_threshold": 1500.0,
+    "savings_vs_zero_detection": 5250.0,
+    "cost_fn": 250.0,
+    "cost_fp": 5.0
+  }
+}
